@@ -1,6 +1,6 @@
 # Calculadora em Python 
 
-Calculadora simples que roda no terminal, faz soma, subtração, divisão e multiplicação.
+Calculadora simples feita em Python. Faz soma, subtração, divisão e multiplicação, e pode ser rodada no terminal ou VSCODE
 
 ## O que ela faz
 
