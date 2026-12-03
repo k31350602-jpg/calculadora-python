@@ -14,7 +14,7 @@ Calculadora simples feita em Python. Faz soma, subtração, divisão e multiplic
 
 1. Instale o Python `Python.org´
 2. Baixe o arquivo `calculadora.py´
-3. Dentro do terminal, dentro da pasta do arquivo, digite: ``python calculadora.py´´
+3. No terminal, dentro da pasta do arquivo, digite: ``python calculadora.py´´
 
   **No VSCODE**
 
