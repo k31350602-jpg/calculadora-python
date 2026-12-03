@@ -1,4 +1,5 @@
 # Calculadora em Python 
+
 Calculadora simples que roda no terminal, faz soma, subtração, divisão e multiplicação.
 
 ## O que ela faz
@@ -17,7 +18,7 @@ Calculadora simples que roda no terminal, faz soma, subtração, divisão e mult
 
   **No VSCODE**
 
-1. Abra a asta do projeto (ex: CTRL + O)
+1. Abra a página de arquivos (ex: CTRL + O)
 2. Selecione o arquivo da calculadora `calculadora.py´ e clique duas vezes para abrir
 3. Clique no botão de play, e o terminal dentro VSCODE vai começar a rodar
 
